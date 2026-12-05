@@ -1,6 +1,6 @@
 # 国外域名代理列表 - 自动生成（含 DNS 泄漏测试域名）
 # BY-小麒
-# 更新时间: Fri Dec  4 04:04:31 UTC 2026
+# 更新时间: Sat Dec  5 11:43:00 UTC 2026
 # 上游 DNS: https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 
 [/000webhost.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -3096,6 +3096,7 @@
 [/pximg.net/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/python.com.tw/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/qbittorrent.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/qgcmz.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/qgirl.com.tw/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/qi-gong.me/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/qianbai.tw/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -4104,6 +4105,7 @@
 [/w-pool.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/w3s.link/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/waffle1999.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/waifulabs.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/wainao.me/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/walletconnect.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/walletconnect.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -4342,6 +4344,7 @@
 [/xn--noss43i.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/xn--oiq.cc/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/xn--p8j9a0d9c9a.xn--q9jyb4c/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/xn--tiq30f9x7a5ym3tz.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/xn--u2u927b.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/xn--vuqv2cf7wzyig79c.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/xnpool.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
