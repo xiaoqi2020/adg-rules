@@ -1,6 +1,6 @@
 # 国外域名代理列表 - 自动生成（含 DNS 泄漏测试域名）
 # BY-小麒
-# 更新时间: Fri Dec 11 19:15:57 UTC 2026
+# 更新时间: Sat Dec 12 17:56:39 UTC 2026
 # 上游 DNS: https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 
 [/000webhost.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -613,6 +613,7 @@
 [/businessinsider.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/businesstoday.com.tw/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/busu.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/buygpt.pro/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/buzzorange.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/buzzsprout.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/bvpn.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -855,6 +856,7 @@
 [/codeskulptor.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/cofacts.tw/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/coffeemanga.to/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/cohere.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/coinbase.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/coinbene.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/coinex.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
