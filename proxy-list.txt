@@ -1,6 +1,6 @@
 # 国外域名代理列表 - 自动生成（含 DNS 泄漏测试域名）
 # BY-小麒
-# 更新时间: Thu Dec 17 09:32:18 UTC 2026
+# 更新时间: Fri Dec 18 09:21:56 UTC 2026
 # 上游 DNS: https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 
 [/000webhost.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -2572,6 +2572,7 @@
 [/mobatek.net/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/mobile01.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/mobileways.de/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/mobilism.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/moby.to/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/mod.io/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/modernchinastudies.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
