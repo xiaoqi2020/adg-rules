@@ -1,6 +1,6 @@
 # 国外域名代理列表 - 自动生成（含 DNS 泄漏测试域名）
 # BY-小麒
-# 更新时间: Fri Dec 18 09:21:56 UTC 2026
+# 更新时间: Sat Dec 19 09:00:23 UTC 2026
 # 上游 DNS: https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 
 [/000webhost.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -1141,6 +1141,7 @@
 [/eevpn.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/efksoft.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/efukt.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/ehgt.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/eic-av.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/eireinikotaerukai.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/eksisozluk.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -2157,6 +2158,7 @@
 [/itemfix.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/itiger.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/itigerup.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/itsacg.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/itshidden.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/itweet.net/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/iuhrdf.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -2725,6 +2727,7 @@
 [/nfscofficial.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/nftstorage.link/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/nga.mil/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/nhentai.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/nhentai.net/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/nic.cz.cc/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/nic.gov/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
