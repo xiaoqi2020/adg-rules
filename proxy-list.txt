@@ -1,6 +1,6 @@
 # 国外域名代理列表 - 自动生成（含 DNS 泄漏测试域名）
 # BY-小麒
-# 更新时间: Fri Dec 25 10:08:24 UTC 2026
+# 更新时间: Sat Dec 26 09:39:45 UTC 2026
 # 上游 DNS: https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 
 [/000webhost.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -1527,6 +1527,7 @@
 [/gjczz.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/glarity.app/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/glass8.eu/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/gle/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/global.bing.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/global.ssl.fastly.net/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/globaljihad.net/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -1568,6 +1569,8 @@
 [/goodreaders.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/goodreads.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/goofind.com/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/goog/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/google/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/google.ac/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/google.ad/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/google.ae/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
@@ -4161,6 +4164,7 @@
 [/weijingsheng.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/weiming.info/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/weisuo.ws/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
+[/welib.gl/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/welt.de/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/wemigrate.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
 [/wengewang.org/]https://cloudflare-dns.com/dns-query https://dns.google/dns-query
